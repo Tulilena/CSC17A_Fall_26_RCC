@@ -59,6 +59,9 @@ class Hand{
         }
         return h;
     }
+    Card getCard(int c)const{
+        return cards[c];
+    }
 
     //prints hand for usr/plyr
     virtual void printHand() const{
@@ -76,6 +79,10 @@ class Hand{
         }
         return *this;
     }
+    Hand& operator +=(const Card &c){
+        addCard(c);
+        return *this;
+        }
 };
 
 
