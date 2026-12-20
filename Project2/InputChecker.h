@@ -1,5 +1,5 @@
 #ifndef INPUTCHECKER_H
-#define INPUT_CHECKER_H
+#define INPUTCHECKER_H
 #include <iostream>
 #include <string>
 
