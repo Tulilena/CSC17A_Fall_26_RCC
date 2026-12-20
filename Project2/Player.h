@@ -11,20 +11,11 @@ class Player{
     int chips;
 
     public:
-    Player(){
-        name="Hatsune Miku";
-        chips=39;
-    }
+    Player();
 
     virtual ~Player(){}
 
-    Player(string n, int c){
-        name=n;
-        chips=c;
-        if(chips<0){
-            chips=0;
-        }
-    }
+    Player(string n, int c);
 
     class NegChips{
         private:
@@ -41,12 +32,7 @@ class Player{
     void setName(string n){
         name=n;
     }
-    void setChips(int c){
-        if(c<0){
-            throw NegChips(c);
-        }
-        chips=c;
-    }
+    void setChips(int c);
 
     virtual bool wantsHit()=0;
     virtual void showHand()const=0;
@@ -60,17 +46,8 @@ class Player{
     }
 
     //op overloads
-    Player& operator+=(int c){
-        chips+=c;
-        return *this;
-    }
-    Player& operator -=(int c){
-        if(c>chips){
-            throw NegChips(chips-c);
-        }
-        chips-=c;
-        return *this;
-    }
+    Player& operator+=(int c);
+    Player& operator -=(int c);
 
 };
 

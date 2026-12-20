@@ -13,43 +13,18 @@ class Game{
     static int gamesPlayed;
 
     public:
-    Game(){
-        name="Test";
-        wins=0;
-        losses=0;
-        ties=0;
-    }
+    Game();
     virtual ~Game(){};
 
-    Game(string n){
-        name=n;
-        wins=0;
-        losses=0;
-        ties=0;
-    }
+    Game(string n);
 
 
-    void addWin(){
-        wins++;
-        gamesPlayed++;
-    }
-    void addLoss(){
-        losses++;
-        gamesPlayed++;
-    }
-    void addTie(){
-        ties++;
-        gamesPlayed++;
-    }
+    void addWin();
+    void addLoss();
+    void addTie();
 
 
-    void showHistory()const{                 //if play bj and mm in one sitting, playedgames gets overrun
-        cout<<name<<"---Games Played: "<<wins+losses+ties<<" Wins: "<<wins<<", Losses: "<<losses;
-        if(ties>0){
-            cout<<", Ties: "<<ties;
-        }
-        cout<<endl;
-    }
+    void showHistory()const;//if play bj and mm in one sitting, playedgames gets overrun
 
     static int getGamesPlayed() {
         return gamesPlayed;
@@ -59,6 +34,5 @@ class Game{
     virtual void rules()const=0;
 };
 
-int Game::gamesPlayed=0;
 
 #endif
