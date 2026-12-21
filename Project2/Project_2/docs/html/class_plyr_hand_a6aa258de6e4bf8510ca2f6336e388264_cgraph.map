@@ -1,0 +1,9 @@
+<map id="PlyrHand::wantsHit" name="PlyrHand::wantsHit">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,141,32"/>
+<area shape="rect" id="Node000002" href="$class_b_j_hand.html#a8a3c57960e1aaee0439b443f6876d752" title=" " alt="" coords="189,5,334,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="141,16,176,18,170,19,141,21"/>
+<area shape="rect" id="Node000003" href="$class_b_j_hand.html#a7762feec998a310756cebe03c3061cc0" title=" " alt="" coords="382,5,511,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="334,16,369,19,364,19,334,21"/>
+<area shape="rect" id="Node000004" href="$class_card.html#ac16141fbd014eed780dd264d5b778e8f" title=" " alt="" coords="559,5,653,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="512,16,546,19,541,19,512,21"/>
+</map>

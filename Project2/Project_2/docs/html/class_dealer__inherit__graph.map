@@ -1,0 +1,7 @@
+<map id="Dealer" name="Dealer">
+<area shape="rect" id="Node000001" title=" " alt="" coords="6,773,100,949"/>
+<area shape="rect" id="Node000002" href="$class_plyr_hand.html" title=" " alt="" coords="6,357,100,725"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="53,738,55,774,50,773,52,743"/>
+<area shape="rect" id="Node000003" href="$class_player.html" title=" " alt="" coords="5,5,100,309"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="53,321,55,358,50,358,53,327"/>
+</map>

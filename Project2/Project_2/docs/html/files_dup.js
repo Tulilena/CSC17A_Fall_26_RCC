@@ -1,0 +1,25 @@
+var files_dup =
+[
+    [ "BJHand.cpp", "_b_j_hand_8cpp.html", null ],
+    [ "BJHand.h", "_b_j_hand_8h.html", "_b_j_hand_8h" ],
+    [ "Blackjack.cpp", "_blackjack_8cpp.html", null ],
+    [ "Blackjack.h", "_blackjack_8h.html", "_blackjack_8h" ],
+    [ "Card.cpp", "_card_8cpp.html", null ],
+    [ "Card.h", "_card_8h.html", "_card_8h" ],
+    [ "Dealer.cpp", "_dealer_8cpp.html", null ],
+    [ "Dealer.h", "_dealer_8h.html", "_dealer_8h" ],
+    [ "Deck.cpp", "_deck_8cpp.html", null ],
+    [ "Deck.h", "_deck_8h.html", "_deck_8h" ],
+    [ "Game.cpp", "_game_8cpp.html", null ],
+    [ "Game.h", "_game_8h.html", "_game_8h" ],
+    [ "Hand.cpp", "_hand_8cpp.html", null ],
+    [ "Hand.h", "_hand_8h.html", "_hand_8h" ],
+    [ "InputChecker.h", "_input_checker_8h.html", "_input_checker_8h" ],
+    [ "main.cpp", "main_8cpp.html", "main_8cpp" ],
+    [ "Mastermind.cpp", "_mastermind_8cpp.html", null ],
+    [ "Mastermind.h", "_mastermind_8h.html", "_mastermind_8h" ],
+    [ "Player.cpp", "_player_8cpp.html", null ],
+    [ "Player.h", "_player_8h.html", "_player_8h" ],
+    [ "PlyrHand.cpp", "_plyr_hand_8cpp.html", null ],
+    [ "PlyrHand.h", "_plyr_hand_8h.html", "_plyr_hand_8h" ]
+];

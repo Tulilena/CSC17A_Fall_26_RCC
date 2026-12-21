@@ -1,0 +1,7 @@
+<map id="Hand::getHand" name="Hand::getHand">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,115,57"/>
+<area shape="rect" id="Node000002" href="$class_card.html#a1e65600c0d0175b848d42acbe8758514" title=" " alt="" coords="163,5,269,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,33,150,29,145,31,116,38"/>
+<area shape="rect" id="Node000003" href="$class_card.html#aaff334f3f2c4055f34ffd1366856faf4" title=" " alt="" coords="167,56,265,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="115,50,154,58,149,59,115,56"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="Mastermind" name="Mastermind">
+<area shape="rect" id="Node000001" title=" " alt="" coords="77,424,186,749"/>
+<area shape="rect" id="Node000002" href="$class_game.html" title=" " alt="" coords="5,5,137,352"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,364,110,424,105,424,99,369"/>
+<area shape="rect" id="Node000003" href="$struct_settings.html" title=" " alt="" coords="162,112,221,245"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="183,243,160,408,155,407,181,248"/>
+</map>

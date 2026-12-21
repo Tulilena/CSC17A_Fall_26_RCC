@@ -1,0 +1,14 @@
+<map id="Mastermind::settingsChng" name="Mastermind::settingsChng">
+<area shape="rect" id="Node000001" title=" " alt="" coords="366,68,540,95"/>
+<area shape="rect" id="Node000002" href="$class_mastermind.html#add8f3e6fc594afefb73382a6009981bd" title=" " alt="" coords="203,43,318,69"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="348,68,318,66,318,61,353,68"/>
+<area shape="rect" id="Node000003" href="$class_mastermind.html#a441259580d74dfa29522b4ecc9635881" title=" " alt="" coords="9,5,151,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="185,42,148,35,147,30,190,40"/>
+<area shape="rect" id="Node000004" href="$class_mastermind.html#ab93da9a334c2d45ff50f71bc6622746a" title=" " alt="" coords="9,68,151,95"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="185,67,152,74,150,69,190,65"/>
+<area shape="rect" id="Node000005" href="$class_mastermind.html#afa7eb80ddb0337efaaa30fe6871ad491" title=" " alt="" coords="5,131,155,157"/>
+<area shape="poly" id="edge6_Node000002_Node000005" title=" " alt="" coords="220,78,110,133,108,128,215,75"/>
+<area shape="poly" id="edge3_Node000003_Node000001" title=" " alt="" coords="166,14,241,17,319,28,375,45,426,67,420,67,374,50,317,33,240,23,167,19"/>
+<area shape="poly" id="edge5_Node000004_Node000001" title=" " alt="" coords="167,79,367,79,364,84,167,84"/>
+<area shape="poly" id="edge7_Node000005_Node000001" title=" " alt="" coords="169,126,369,93,370,98,170,132"/>
+</map>

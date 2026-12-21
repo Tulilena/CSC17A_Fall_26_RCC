@@ -1,0 +1,5 @@
+<map id="Deck" name="Deck">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,317,114,792"/>
+<area shape="rect" id="Node000002" href="$class_card.html" title=" " alt="" coords="19,5,100,245"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="60,242,62,301,57,300,60,248"/>
+</map>

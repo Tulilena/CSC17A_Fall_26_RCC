@@ -1,0 +1,13 @@
+<map id="Blackjack::askName" name="Blackjack::askName">
+<area shape="rect" id="Node000001" title=" " alt="" coords="735,31,877,57"/>
+<area shape="rect" id="Node000002" href="$class_blackjack.html#a9ade1b65129de1e7ff24e6b85ed3463a" title=" " alt="" coords="542,5,687,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="716,32,687,31,687,26,722,33"/>
+<area shape="rect" id="Node000003" href="$class_blackjack.html#a3d0db3a87b13500e858f4c05ad172615" title=" " alt="" coords="390,31,494,57"/>
+<area shape="poly" id="edge6_Node000001_Node000003" title=" " alt="" coords="716,44,495,47,495,41,722,44"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="529,31,495,39,495,34,524,32"/>
+<area shape="rect" id="Node000004" href="$class_blackjack.html#ac2533f30a1af271725a0cf4c8d9ac4ed" title=" " alt="" coords="202,5,342,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="372,34,342,32,343,26,377,34"/>
+<area shape="rect" id="Node000005" href="$class_blackjack.html#ad3763c9ebdf9b619b73d2fd833890821" title=" " alt="" coords="5,31,154,57"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="184,30,154,37,154,32,189,30"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="170,41,390,41,389,47,170,47"/>
+</map>

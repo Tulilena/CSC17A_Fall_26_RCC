@@ -1,0 +1,27 @@
+<map id="Dealer::showHand" name="Dealer::showHand">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,81,135,108"/>
+<area shape="rect" id="Node000002" href="$class_b_j_hand.html#a27f260ae6c8f4befe29be4da5d884d1b" title=" " alt="" coords="183,107,315,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,101,170,107,165,109,135,106"/>
+<area shape="rect" id="Node000011" href="$class_b_j_hand.html#aa4d71e108e609e4c710f5cb109228f8b" title=" " alt="" coords="363,5,574,32"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="134,80,380,33,379,38,136,85"/>
+<area shape="rect" id="Node000003" href="$class_hand.html#a76fbaba762d81277b5e10b64341773bb" title=" " alt="" coords="414,56,523,83"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="309,103,401,84,396,86,311,109"/>
+<area shape="rect" id="Node000006" href="$class_b_j_hand.html#af9c7e74cf2d161e0cfc4965f5409f45a" title=" " alt="" coords="418,157,520,184"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="310,131,405,155,400,156,310,137"/>
+<area shape="rect" id="Node000007" href="$class_b_j_hand.html#a8a3c57960e1aaee0439b443f6876d752" title=" " alt="" coords="622,157,768,184"/>
+<area shape="poly" id="edge11_Node000002_Node000007" title=" " alt="" coords="315,120,436,128,575,143,623,154,618,154,574,148,436,133,316,125"/>
+<area shape="rect" id="Node000010" href="$class_b_j_hand.html#a354bfe0324aa3a994c595ad5d9866a3e" title=" " alt="" coords="412,208,525,235"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="267,131,310,163,364,194,400,208,394,208,362,198,307,167,266,136"/>
+<area shape="rect" id="Node000004" href="$class_card.html#a1e65600c0d0175b848d42acbe8758514" title=" " alt="" coords="642,56,748,83"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="523,67,629,69,624,70,524,72"/>
+<area shape="rect" id="Node000005" href="$class_card.html#aaff334f3f2c4055f34ffd1366856faf4" title=" " alt="" coords="646,5,744,32"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="523,55,633,32,628,34,524,60"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="520,168,610,170,604,171,520,173"/>
+<area shape="rect" id="Node000008" href="$class_b_j_hand.html#a7762feec998a310756cebe03c3061cc0" title=" " alt="" coords="816,157,945,184"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="768,168,803,171,797,171,768,173"/>
+<area shape="rect" id="Node000009" href="$class_card.html#ac16141fbd014eed780dd264d5b778e8f" title=" " alt="" coords="993,157,1086,184"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="945,168,980,171,975,171,945,173"/>
+<area shape="poly" id="edge10_Node000010_Node000007" title=" " alt="" coords="525,206,615,188,620,188,526,211"/>
+<area shape="poly" id="edge13_Node000011_Node000004" title=" " alt="" coords="532,30,629,54,624,54,532,35"/>
+<area shape="poly" id="edge14_Node000011_Node000005" title=" " alt="" coords="574,16,633,18,628,19,575,21"/>
+</map>

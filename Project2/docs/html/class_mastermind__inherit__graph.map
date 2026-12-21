@@ -1,0 +1,5 @@
+<map id="Mastermind" name="Mastermind">
+<area shape="rect" id="Node000001" title=" " alt="" coords="17,400,126,725"/>
+<area shape="rect" id="Node000002" href="$class_game.html" title=" " alt="" coords="5,5,137,352"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="72,364,74,401,69,400,71,370"/>
+</map>

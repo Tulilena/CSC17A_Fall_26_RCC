@@ -1,0 +1,10 @@
+<map id="Blackjack::placeBet" name="Blackjack::placeBet">
+<area shape="rect" id="Node000001" title=" " alt="" coords="542,31,680,57"/>
+<area shape="rect" id="Node000002" href="$class_blackjack.html#ad3763c9ebdf9b619b73d2fd833890821" title=" " alt="" coords="346,31,494,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="524,44,494,47,494,41,529,44"/>
+<area shape="rect" id="Node000003" href="$class_blackjack.html#a3d0db3a87b13500e858f4c05ad172615" title=" " alt="" coords="194,5,298,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="328,31,298,29,299,24,333,31"/>
+<area shape="rect" id="Node000004" href="$class_blackjack.html#ac2533f30a1af271725a0cf4c8d9ac4ed" title=" " alt="" coords="5,31,146,57"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="176,29,147,36,146,31,181,28"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="161,41,346,41,345,47,161,47"/>
+</map>
